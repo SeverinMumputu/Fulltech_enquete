@@ -1,0 +1,127 @@
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+
+}
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 1300px;
+    height: 800px;
+    background-image: url("1.jpg");
+    background-size: cover;
+    z-index: -100;
+    margin:auto;
+
+}
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 14px;
+}
+header{
+    max-width: 80%;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+nav{
+    display:flex;
+    flex-wrap: wrap;
+    align-items: center;
+    width: 100%;
+    padding: 30px 0 10px;
+}
+nav .logo{
+    width: 120px;
+    margin-right: 100px;
+
+}
+nav .menu-icon{
+    width: 60px;
+    cursor:pointer;
+
+}
+nav ul{
+    flex: 1;
+    display: flex;
+    justify-self: flex-end;
+    padding-right: 40px;
+    
+
+}
+nav ul li{
+    list-style: none;
+    margin-left: 100px;
+
+
+
+
+    
+
+}
+nav ul li a{
+    text-decoration: none;
+    color: rgb(121, 226, 121);
+    font-size: 1.2rem;
+    transition: color .3s;
+    
+}
+nav ul li a:hover {
+    color: whitesmoke;
+
+}
+.text {
+    padding: 70px 0;
+    color: rgb(130, 235, 130);
+    max-width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+.text h1{
+    font-size: 75px;
+    line-height: 1.5;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+    text-shadow: 1px 1px 2px ;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.text p {
+    font-size: 1.2rem;
+    line-height: 1.5;
+    letter-spacing: 1px;
+    margin-bottom: 2rem;
+}
+.text a {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 1.25rem;
+    border:1px solid white;
+    color: green;
+    padding:  10px 20px;
+    margin-right: 30px;
+}
+.text a.cv {
+    color:whitesmoke;
+    background-color: green;
+}
+.text a.moi{
+    color:whitesmoke;
+    background-color: green;
+}
+li{
+    
+    float: right;
+    
+}
+.menu-icon{
+    object-fit: cover ;
+}
+
+
+
+
+
